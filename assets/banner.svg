@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kim Ki-Ho, AI Engineer: LLM Agent, RAG, LLMOps">
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="92" font-size="20" font-weight="600" fill="#6B7280" letter-spacing="3">KIM KI-HO</text>
+    <text x="62" y="160" font-size="64" font-weight="800" fill="#111827">AI Engineer</text>
+    <text x="64" y="202" font-size="24" fill="#2563EB">LLM Agent <tspan fill="#9CA3AF">/</tspan> RAG <tspan fill="#9CA3AF">/</tspan> LLMOps</text>
+    <line x1="64" y1="232" x2="560" y2="232" stroke="#E5E7EB"/>
+    <text x="64" y="260" font-size="15" fill="#6B7280">Multi-Agent · LangGraph · HITL · Evaluation · Spiking Neural Networks</text>
+  </g>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#374151">
+    <path d="M820 92 H880 M970 92 H1030 M925 114 V150 M925 194 V214" stroke="#CBD5E1" stroke-width="2" fill="none"/>
+    <rect x="730" y="70" width="90" height="44" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="775" y="97" text-anchor="middle">GUARD</text>
+    <rect x="880" y="70" width="90" height="44" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
+    <text x="925" y="97" text-anchor="middle" fill="#2563EB">AGENT</text>
+    <rect x="1030" y="70" width="90" height="44" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="1075" y="97" text-anchor="middle">MCP</text>
+    <rect x="880" y="150" width="90" height="44" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="925" y="177" text-anchor="middle">RAG</text>
+    <rect x="880" y="214" width="90" height="44" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="925" y="241" text-anchor="middle">EVAL</text>
+  </g>
+</svg>
