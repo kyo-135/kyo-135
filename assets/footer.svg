@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Thanks for visiting">
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="120" fill="#FFFFFF"/>
+  <path d="M0 70 C200 40 400 100 600 70 S1000 40 1200 70" fill="none" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="572" y="66" width="56" height="6" rx="3" fill="url(#accent)"/>
+  <text x="600" y="106" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#9CA3AF">Thanks for visiting · Kim Ki-Ho</text>
+</svg>

@@ -1,23 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kim Ki-Ho, AI Engineer: LLM Agent, RAG, LLMOps">
-  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Kim Ki-Ho, AI Engineer: LLM Agent, RAG, LLMOps">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#E5E7EB"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="#FFFFFF"/>
+  <rect x="640" y="18" width="540" height="284" fill="url(#dots)"/>
+  <rect x="64" y="64" width="56" height="6" rx="3" fill="url(#accent)"/>
   <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="64" y="92" font-size="20" font-weight="600" fill="#6B7280" letter-spacing="3">KIM KI-HO</text>
-    <text x="62" y="160" font-size="64" font-weight="800" fill="#111827">AI Engineer</text>
-    <text x="64" y="202" font-size="24" fill="#2563EB">LLM Agent <tspan fill="#9CA3AF">/</tspan> RAG <tspan fill="#9CA3AF">/</tspan> LLMOps</text>
-    <line x1="64" y1="232" x2="560" y2="232" stroke="#E5E7EB"/>
-    <text x="64" y="260" font-size="15" fill="#6B7280">Multi-Agent · LangGraph · HITL · Evaluation · Spiking Neural Networks</text>
+    <text x="64" y="112" font-size="22" font-weight="600" fill="#6B7280">Hi, I'm</text>
+    <text x="62" y="178" font-size="68" font-weight="800" fill="#111827">Kim Ki-Ho</text>
+    <text x="64" y="222" font-size="26" font-weight="600" fill="url(#accent)">AI Engineer · LLM Agent / RAG / LLMOps</text>
+    <text x="64" y="262" font-size="16" fill="#9CA3AF">Multi-Agent · Human-in-the-Loop · Evaluation · SNN Security</text>
   </g>
-  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#374151">
-    <path d="M820 92 H880 M970 92 H1030 M925 114 V150 M925 194 V214" stroke="#CBD5E1" stroke-width="2" fill="none"/>
-    <rect x="730" y="70" width="90" height="44" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
-    <text x="775" y="97" text-anchor="middle">GUARD</text>
-    <rect x="880" y="70" width="90" height="44" rx="10" fill="#EFF6FF" stroke="#2563EB"/>
-    <text x="925" y="97" text-anchor="middle" fill="#2563EB">AGENT</text>
-    <rect x="1030" y="70" width="90" height="44" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
-    <text x="1075" y="97" text-anchor="middle">MCP</text>
-    <rect x="880" y="150" width="90" height="44" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
-    <text x="925" y="177" text-anchor="middle">RAG</text>
-    <rect x="880" y="214" width="90" height="44" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
-    <text x="925" y="241" text-anchor="middle">EVAL</text>
+  <g fill="none" stroke="#CBD5E1" stroke-width="2">
+    <path d="M800 110 H860"/>
+    <path d="M980 110 H1040"/>
+    <path d="M920 132 V180"/>
+    <path d="M920 224 V250 H980"/>
+    <path d="M920 250 H860"/>
   </g>
+  <g font-family="'SFMono-Regular', Consolas, monospace" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="700" y="88" width="100" height="44" rx="12" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="750" y="115" fill="#374151">GUARD</text>
+    <rect x="860" y="84" width="120" height="52" rx="14" fill="#EEF2FF" stroke="url(#accent)" stroke-width="2"/>
+    <text x="920" y="115" fill="#4338CA">AGENT</text>
+    <rect x="1040" y="88" width="100" height="44" rx="12" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="1090" y="115" fill="#374151">MCP</text>
+    <rect x="870" y="180" width="100" height="44" rx="12" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="920" y="207" fill="#374151">RAG</text>
+    <rect x="760" y="230" width="100" height="40" rx="12" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="810" y="255" fill="#374151">HITL</text>
+    <rect x="980" y="230" width="100" height="40" rx="12" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="1030" y="255" fill="#374151">EVAL</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#E5E7EB"/>
 </svg>
