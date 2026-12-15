@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="TECH STACK">
+  <circle cx="10" cy="28" r="7" fill="#47B5E6"/>
+  <text x="30" y="35" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4" fill="#5A6577">TECH STACK</text>
+  <line x1="205.0" y1="28" x2="1050" y2="28" stroke="#DCE1EA" stroke-width="2"/>
+  <text x="1196" y="34" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" font-weight="700" fill="#9FB0C9">SECTION 03</text>
+</svg>

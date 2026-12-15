@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="30" viewBox="0 0 97 30" role="img" aria-label="ML · DL">
+  <rect x="1" y="1" width="95" height="28" rx="6" fill="#F3F5F9" stroke="#DCE1EA"/>
+  <circle cx="16" cy="15" r="4.5" fill="#47B5E6"/>
+  <text x="28" y="20" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#1B2433">ML · DL</text>
+</svg>

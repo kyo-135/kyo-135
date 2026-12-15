@@ -2,21 +2,20 @@
 
 <img src="assets/banner.svg" alt="Kim Ki-Ho · AI Engineer · LLM Agent / RAG / LLMOps" width="100%">
 
-<a href="https://github.com/kyo-135"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=4F46E5&center=true&vCenter=true&width=640&lines=Multi-Agent+Orchestration+with+LangGraph;RAG+%26+Vector+Search+Pipelines;LLMOps%3A+Tracing%2C+Evaluation%2C+Regression;Backdoor+Defense+for+Spiking+Neural+Networks" alt="Typing SVG"></a>
+<a href="https://github.com/kyo-135"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3A7DC4&center=true&vCenter=true&width=640&lines=Multi-Agent+Orchestration+with+LangGraph;RAG+%26+Vector+Search+Pipelines;LLMOps%3A+Tracing%2C+Evaluation%2C+Regression;Backdoor+Defense+for+Spiking+Neural+Networks" alt="Typing SVG"></a>
 
-[![Paper](https://img.shields.io/badge/Paper-Electronics_2026-4F46E5?style=flat-square&logo=googlescholar&logoColor=white)](https://doi.org/10.3390/electronics15050937)
-![SKN AI Camp](https://img.shields.io/badge/SK_Networks_Family_AI_Camp-34th-E4002B?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-LLM_Agent_·_RAG_·_LLMOps-111827?style=flat-square)
+[![Paper](https://img.shields.io/badge/Paper-Electronics_2026-1E2A3D?style=flat-square&logo=googlescholar&logoColor=white)](https://doi.org/10.3390/electronics15050937)
+![SKN AI Camp](https://img.shields.io/badge/SK_Networks_Family_AI_Camp-34th-1E2A3D?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-LLM_Agent_·_RAG_·_LLMOps-1E2A3D?style=flat-square)
 
 [About](#about) · [Projects](#projects) · [Tech Stack](#tech-stack)
 
 </div>
 
----
 
 <a id="about"></a>
 
-## 🙋 About Me
+<img src="assets/section-about.svg" width="100%" alt="About Me">
 
 LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔지니어입니다.<br>
 SK네트웍스 Family AI 캠프 34기에서 LangChain·LangGraph 기반 다중 에이전트 오케스트레이션과 작가 승인 중심의 Human-in-the-loop 흐름을 구축했습니다.<br>
@@ -24,13 +23,14 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 문서 구조에 맞춘 청킹과 메타데이터 필터 설계로 RAG 챗봇의 검색 범위와 근거 품질을 다듬었습니다.<br>
 스파이킹 신경망(SNN)의 백도어 제거 기법을 연구해 *Electronics*(MDPI, 2026)에 1저자 논문을 게재했습니다.
 
----
 
 <a id="projects"></a>
 
-## 🚀 Projects
+<img src="assets/section-projects.svg" width="100%" alt="Projects">
 
-### 1) 📖 STORYFORK — 다중 AI 에이전트 기반 독자 참여형 스토리 창작 플랫폼
+<img src="assets/entry-001.svg" width="100%" alt="No.001 STORYFORK">
+
+**다중 AI 에이전트 기반 독자 참여형 스토리 창작 플랫폼**
 
 > SK네트웍스 Family AI 캠프 34기 최종 프로젝트 · 2026.10 ~ 2026.12<br>
 > Repository : [SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-4TEAM](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-4TEAM)
@@ -46,18 +46,18 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 - Langfuse·DeepEval 기반으로 역할 8개의 G-Eval·Faithfulness 집필 평가와 Celery 평가 워커, 운영 화면 평가 패널을 구축하고, 회귀 평가를 통과한 프롬프트만 후보로 등록되는 LLMOps 체계 구성.
 - 프롬프트가 33개로 늘며 2\~4초 걸리고 기동 직후 시간 초과되던 프롬프트 목록 API를 프롬프트별 병렬 조회로 바꿔 개선.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square)
-![DeepEval](https://img.shields.io/badge/DeepEval-6D28D9?style=flat-square)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1E2A3D?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E2A3D?style=flat-square&logo=fastapi&logoColor=009688)
+![LangChain](https://img.shields.io/badge/LangChain-1E2A3D?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1E2A3D?style=flat-square&logo=langgraph&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-1E2A3D?style=flat-square&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-1E2A3D?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-1E2A3D?style=flat-square)
+![DeepEval](https://img.shields.io/badge/DeepEval-1E2A3D?style=flat-square)
+![Celery](https://img.shields.io/badge/Celery-1E2A3D?style=flat-square&logo=celery&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E2A3D?style=flat-square&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-1E2A3D?style=flat-square&logo=react&logoColor=61dafb)
+![TypeScript](https://img.shields.io/badge/TypeScript-1E2A3D?style=flat-square&logo=typescript&logoColor=white)
 
 <details>
 <summary>전체 사용 기술 보기</summary>
@@ -75,7 +75,9 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 
 </details>
 
-### 2) 🎓 PLAYDATA LXP 2.0 — 부트캠프 LMS를 확장한 AI 학습·취업 코치
+<img src="assets/entry-002.svg" width="100%" alt="No.002 PLAYDATA LXP 2.0">
+
+**부트캠프 LMS를 확장한 AI 학습·취업 코치**
 
 > SK네트웍스 Family AI 캠프 34기 4차 프로젝트 · 2026.09 ~ 2026.10<br>
 > Repository : [SKNETWORKS-FAMILY-AICAMP/SKN34-4th-2Team](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-4th-2Team)
@@ -89,14 +91,14 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 - 정책·공지·프로젝트별 namespace와 기수 메타데이터 필터 중심으로 벡터 DB 스키마를 설계하고, 정책 검색에 기수가 반영되지 않거나 오래된 공지가 우선되던 문제를 해결.
 - 주요 기능 테스트를 계획·수행해 학생 챗봇 Python 테스트 231개, 라우팅 50/50턴, RAG 8/8개 통과를 확인하고 README와 필수 산출물 작성.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django_Ninja-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1E2A3D?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django_Ninja-1E2A3D?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E2A3D?style=flat-square&logo=fastapi&logoColor=009688)
+![LangGraph](https://img.shields.io/badge/LangGraph-1E2A3D?style=flat-square&logo=langgraph&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-1E2A3D?style=flat-square&logo=openai&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-1E2A3D?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E2A3D?style=flat-square&logo=postgresql&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon_S3-1E2A3D?style=flat-square&logo=amazons3&logoColor=569A31)
 
 <details>
 <summary>전체 사용 기술 보기</summary>
@@ -112,7 +114,9 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 
 </details>
 
-### 3) 🧠 SNN Fine-Pruning — 스파이킹 신경망 백도어 제거 연구 (HS-FP · SS-FP)
+<img src="assets/entry-003.svg" width="100%" alt="No.003 SNN Fine-Pruning">
+
+**스파이킹 신경망 백도어 제거 연구 (HS-FP · SS-FP)**
 
 > 연구 프로젝트 · 2025.12 ~ 2026.02 · *Electronics* 2026 게재 (1저자)<br>
 > Repository : [gggggggho/SNN-Fine-pruning](https://github.com/gggggggho/SNN-Fine-pruning) · Paper : [doi:10.3390/electronics15050937](https://doi.org/10.3390/electronics15050937)
@@ -124,59 +128,58 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 - static·moving·smart 백도어 공격과 N-MNIST·DVS128-Gesture로 평가해, N-MNIST에서 HS-FP로 정확도 99.25\~99.34%를 유지하면서 공격 성공률을 9.94\~12.35%로 억제.
 - 공격 학습·방어 적용 명령과 체크포인트 구성을 문서화해 실험 재현성을 확보.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![SpikingJelly](https://img.shields.io/badge/SpikingJelly-1F2937?style=flat-square)
-![CUDA](https://img.shields.io/badge/CUDA_·_CuPy-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1E2A3D?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-1E2A3D?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![SpikingJelly](https://img.shields.io/badge/SpikingJelly-1E2A3D?style=flat-square)
+![CUDA](https://img.shields.io/badge/CUDA_·_CuPy-1E2A3D?style=flat-square&logo=nvidia&logoColor=76B900)
 
----
 
 <a id="tech-stack"></a>
 
-## 🛠 Tech Stack
+<img src="assets/section-stack.svg" width="100%" alt="Tech Stack">
 
 <div align="center">
 
-**AI · LLM**<br>
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+<img src="assets/stack-ai-llm.svg" height="30" alt="AI · LLM"><br>
+![LangChain](https://img.shields.io/badge/LangChain-1E2A3D?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1E2A3D?style=for-the-badge&logo=langgraph&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-1E2A3D?style=for-the-badge&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-1E2A3D?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-1E2A3D?style=for-the-badge)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-1E2A3D?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
-**LLMOps · Evaluation**<br>
-![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=for-the-badge)
-![DeepEval](https://img.shields.io/badge/DeepEval-6D28D9?style=for-the-badge)
-![Ragas](https://img.shields.io/badge/Ragas-F59E0B?style=for-the-badge)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+<img src="assets/stack-llmops-evaluation.svg" height="30" alt="LLMOps · Evaluation"><br>
+![Langfuse](https://img.shields.io/badge/Langfuse-1E2A3D?style=for-the-badge)
+![DeepEval](https://img.shields.io/badge/DeepEval-1E2A3D?style=for-the-badge)
+![Ragas](https://img.shields.io/badge/Ragas-1E2A3D?style=for-the-badge)
+![LangSmith](https://img.shields.io/badge/LangSmith-1E2A3D?style=for-the-badge&logo=langchain&logoColor=white)
 
-**ML · DL**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![SpikingJelly](https://img.shields.io/badge/SpikingJelly-1F2937?style=for-the-badge)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+<img src="assets/stack-ml-dl.svg" height="30" alt="ML · DL"><br>
+![PyTorch](https://img.shields.io/badge/PyTorch-1E2A3D?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![SpikingJelly](https://img.shields.io/badge/SpikingJelly-1E2A3D?style=for-the-badge)
+![CUDA](https://img.shields.io/badge/CUDA-1E2A3D?style=for-the-badge&logo=nvidia&logoColor=76B900)
 
-**Backend**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+<img src="assets/stack-backend.svg" height="30" alt="Backend"><br>
+![Python](https://img.shields.io/badge/Python-1E2A3D?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E2A3D?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Django](https://img.shields.io/badge/Django-1E2A3D?style=for-the-badge&logo=django&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-1E2A3D?style=for-the-badge&logo=springboot&logoColor=6DB33F)
+![Celery](https://img.shields.io/badge/Celery-1E2A3D?style=for-the-badge&logo=celery&logoColor=white)
 
-**Frontend**<br>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+<img src="assets/stack-frontend.svg" height="30" alt="Frontend"><br>
+![TypeScript](https://img.shields.io/badge/TypeScript-1E2A3D?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-1E2A3D?style=for-the-badge&logo=react&logoColor=61dafb)
+![Vite](https://img.shields.io/badge/Vite-1E2A3D?style=for-the-badge&logo=vite&logoColor=646CFF)
 
-**Data · Infra**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+<img src="assets/stack-data-infra.svg" height="30" alt="Data · Infra"><br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E2A3D?style=for-the-badge&logo=postgresql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-1E2A3D?style=for-the-badge&logo=neo4j&logoColor=4581C3)
+![Redis](https://img.shields.io/badge/Redis-1E2A3D?style=for-the-badge&logo=redis&logoColor=FF4438)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-1E2A3D?style=for-the-badge&logo=rabbitmq&logoColor=FF6600)
+![Docker](https://img.shields.io/badge/Docker-1E2A3D?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Nginx](https://img.shields.io/badge/Nginx-1E2A3D?style=for-the-badge&logo=nginx&logoColor=009639)
+![AWS](https://img.shields.io/badge/AWS-1E2A3D?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1E2A3D?style=for-the-badge&logo=githubactions&logoColor=2088FF)
 
 </div>
 

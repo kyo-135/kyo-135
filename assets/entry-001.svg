@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="No.001 STORYFORK">
+  <defs><clipPath id="r"><rect width="1200" height="72" rx="14"/></clipPath></defs>
+  <g clip-path="url(#r)">
+  <rect width="1200" height="72" fill="#1E2A3D"/>
+  <rect y="67" width="360.0" height="5" fill="#D94848"/><rect x="360.0" y="67" width="840.0" height="5" fill="#47B5E6"/>
+  <text x="32" y="44" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" font-weight="700" fill="#47B5E6">No.001</text>
+  <text x="138" y="45" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#FFFFFF">STORYFORK</text>
+  <text x="1168" y="43" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#9FB0C9">FINAL PROJECT  ·  2026.10 – 2026.12</text>
+  </g>
+</svg>
