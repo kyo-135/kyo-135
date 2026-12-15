@@ -2,20 +2,20 @@
 
 <img src="assets/label-contact.svg" width="100%" alt="Contact">
 
-<a href="mailto:"><img src="assets/contact-email.svg" width="49%" alt="Email"></a>
+<a href="mailto:rlarlgh1358@gmail.com"><img src="assets/contact-email.svg" width="49%" alt="Email: rlarlgh1358@gmail.com"></a>
 
 <img src="assets/label-community.svg" width="100%" alt="Community">
 
 <a href="https://github.com/kyo-135"><img src="assets/community-github.svg" width="49%" alt="GitHub: github.com/kyo-135"></a>
-<a href="https://velog.io/@"><img src="assets/community-velog.svg" width="49%" alt="velog"></a>
+<a href="https://velog.io/@kimkyo/posts"><img src="assets/community-velog.svg" width="49%" alt="velog: velog.io/@kimkyo"></a>
 
 <div align="center">
 
-<a href="https://github.com/kyo-135"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3A7DC4&center=true&vCenter=true&width=640&lines=Multi-Agent+Orchestration+with+LangGraph;RAG+%26+Vector+Search+Pipelines;LLMOps%3A+Tracing%2C+Evaluation%2C+Regression;Backdoor+Defense+for+Spiking+Neural+Networks" alt="Typing SVG"></a>
+<img src="assets/typing.svg" width="100%" alt="AI · AX · Backend Engineer — AI Agent Architecture · RAG Retrieval Strategy · LLM Evaluation">
 
-[![Paper](https://img.shields.io/badge/Paper-Electronics_2026-1E2A3D?style=flat-square&logo=googlescholar&logoColor=white)](https://doi.org/10.3390/electronics15050937)
+[![Paper](https://img.shields.io/badge/Paper-Electronics_2026_·_1st_Author-1E2A3D?style=flat-square&logo=googlescholar&logoColor=white)](https://doi.org/10.3390/electronics15050937)
+![Incheon National University](https://img.shields.io/badge/Incheon_National_Univ.-Information_%26_Telecommunication_Eng.-1E2A3D?style=flat-square)
 ![SKN AI Camp](https://img.shields.io/badge/SK_Networks_Family_AI_Camp-34th-1E2A3D?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-LLM_Agent_·_RAG_·_LLMOps-1E2A3D?style=flat-square)
 
 [About](#about) · [Projects](#projects) · [Tech Stack](#tech-stack)
 
@@ -45,7 +45,7 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 > Repository : [SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-4TEAM](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-4TEAM)
 
 작가와 AI가 함께 회차를 집필하고, 독자는 원작의 특정 회차에서 이야기를 분기(Fork)해 이어 쓰는 창작 플랫폼입니다.<br>
-집필 AI의 다중 에이전트 구조를 맡아, 커밋 435건으로 AI 서비스의 오케스트레이션과 평가 모듈 개발을 주도했습니다.
+**담당 역할** : AI 에이전트 전체 아키텍처 설계·구현 · RAG 검색 전략·아키텍처 설계·구현 · LLM 평가 및 개선
 
 - LangGraph 기반 집필 AI를 메인 에이전트 오케스트레이션 구조로 전환하고, Writing & Editing·Manuscript Review·Research·Rating 등 업무 Agent를 `create_agent`와 공통 미들웨어로 통일해 병렬 호출하도록 구현.
 - LangChain 미들웨어로 Decision Guard 입력 가드레일을 구현하고, 라우팅 평가 세트(49건)를 회귀 평가에 연결한 뒤 moderation 병렬 판정과 클라이언트 재사용으로 판정 지연을 줄이고 일상 대화의 오거절을 해소.
