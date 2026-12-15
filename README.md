@@ -1,15 +1,15 @@
-<img src="assets/banner.svg?v=202612150543" alt="Kim Ki-Ho · AI / AX / Backend Engineer" width="100%">
+<img src="assets/banner.svg?v=202612150600" alt="Kim Ki-Ho · AI / AX / Backend Engineer" width="100%">
 
-<img src="assets/typing.svg?v=202612150543" width="100%" alt="AI · AX · Backend Engineer — AI Agent Architecture · RAG Retrieval Strategy · LLM Evaluation">
+<img src="assets/typing.svg?v=202612150600" width="100%" alt="AI · AX · Backend Engineer — AI Agent Architecture · RAG Retrieval Strategy · LLM Evaluation">
 
-<img src="assets/label-contact.svg?v=202612150543" width="100%" alt="Contact">
+<img src="assets/label-contact.svg?v=202612150600" width="100%" alt="Contact">
 
-<a href="mailto:rlarlgh1358@gmail.com"><img src="assets/contact-email.svg?v=202612150543" width="49%" alt="Email: rlarlgh1358@gmail.com"></a>
+<a href="mailto:rlarlgh1358@gmail.com"><img src="assets/contact-email.svg?v=202612150600" width="49%" alt="Email: rlarlgh1358@gmail.com"></a>
 
-<img src="assets/label-community.svg?v=202612150543" width="100%" alt="Community">
+<img src="assets/label-community.svg?v=202612150600" width="100%" alt="Community">
 
-<a href="https://github.com/kyo-135"><img src="assets/community-github.svg?v=202612150543" width="49%" alt="GitHub: github.com/kyo-135"></a>
-<a href="https://velog.io/@kimkyo/posts"><img src="assets/community-velog.svg?v=202612150543" width="49%" alt="velog: velog.io/@kimkyo"></a>
+<a href="https://github.com/kyo-135"><img src="assets/community-github.svg?v=202612150600" width="49%" alt="GitHub: github.com/kyo-135"></a>
+<a href="https://velog.io/@kimkyo/posts"><img src="assets/community-velog.svg?v=202612150600" width="49%" alt="velog: velog.io/@kimkyo"></a>
 
 <div align="center">
 
@@ -24,20 +24,23 @@
 
 <a id="about"></a>
 
-<img src="assets/section-about.svg?v=202612150543" width="100%" alt="About Me">
+<img src="assets/section-about.svg?v=202612150600" width="100%" alt="About Me">
 
-LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔지니어입니다.<br>
-SK네트웍스 Family AI 캠프 34기에서 LangChain·LangGraph 기반 다중 에이전트 오케스트레이션과 작가 승인 중심의 Human-in-the-loop 흐름을 구축했습니다.<br>
-Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트와 모델 변경을 수치로 판단하고, 그 결과를 운영 화면에 연결했습니다.<br>
-문서 구조에 맞춘 청킹과 메타데이터 필터 설계로 RAG 챗봇의 검색 범위와 근거 품질을 다듬었습니다.<br>
-스파이킹 신경망(SNN)의 백도어 제거 기법을 연구해 *Electronics*(MDPI, 2026)에 1저자 논문을 게재했습니다.
+<img src="assets/about-intro.svg?v=202612150600" width="100%" alt="Human-in-the-Loop Engineer: 에이전트에게 일을 맡기는 방식을 설계하는 엔지니어입니다.">
 
+LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔지니어입니다. SK네트웍스 Family AI 캠프 34기에서 다중 에이전트 아키텍처, RAG 검색 전략, LLM 평가·개선을 맡았고, 스파이킹 신경망 백도어 방어 연구로 *Electronics*(MDPI, 2026)에 1저자 논문을 게재했습니다.
+
+- **문제의식** — 코딩 에이전트를 써 볼수록 확신했습니다. 아직은 사람이 없으면 프로젝트도, 협업도 굴러가지 않습니다.
+- **관찰** — 아키텍처 세부 설계와 테스트·검증은 아직 사람의 몫이고, Hook·MCP·오케스트레이션·Skill·Plugin 구성에 따라 결과가 천차만별입니다.
+- **방식** — Orca로 에이전트를 오케스트레이션하고 도구를 단계마다 배치해, 아래 다섯 단계를 지킵니다.
+
+<img src="assets/about-workflow.svg?v=202612150600" width="100%" alt="문제 정의 → 수정·구현 설계 → 구현 → 테스트 → 검증">
 
 <a id="projects"></a>
 
-<img src="assets/section-projects.svg?v=202612150543" width="100%" alt="Projects">
+<img src="assets/section-projects.svg?v=202612150600" width="100%" alt="Projects">
 
-<img src="assets/entry-001.svg?v=202612150543" width="100%" alt="No.001 STORYFORK">
+<img src="assets/entry-001.svg?v=202612150600" width="100%" alt="No.001 STORYFORK">
 
 **다중 AI 에이전트 기반 독자 참여형 스토리 창작 플랫폼**
 
@@ -84,7 +87,7 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 
 </details>
 
-<img src="assets/entry-002.svg?v=202612150543" width="100%" alt="No.002 PLAYDATA LXP 2.0">
+<img src="assets/entry-002.svg?v=202612150600" width="100%" alt="No.002 PLAYDATA LXP 2.0">
 
 **부트캠프 LMS를 확장한 AI 학습·취업 코치**
 
@@ -123,7 +126,7 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 
 </details>
 
-<img src="assets/entry-003.svg?v=202612150543" width="100%" alt="No.003 SNN Fine-Pruning">
+<img src="assets/entry-003.svg?v=202612150600" width="100%" alt="No.003 SNN Fine-Pruning">
 
 **스파이킹 신경망 백도어 제거 연구 (HS-FP · SS-FP)**
 
@@ -145,11 +148,11 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 
 <a id="tech-stack"></a>
 
-<img src="assets/section-stack.svg?v=202612150543" width="100%" alt="Tech Stack">
+<img src="assets/section-stack.svg?v=202612150600" width="100%" alt="Tech Stack">
 
 <div align="center">
 
-<img src="assets/stack-ai-llm.svg?v=202612150543" height="30" alt="AI · LLM"><br>
+<img src="assets/stack-ai-llm.svg?v=202612150600" height="30" alt="AI · LLM"><br>
 ![LangChain](https://img.shields.io/badge/LangChain-1E2A3D?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1E2A3D?style=for-the-badge&logo=langgraph&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-1E2A3D?style=for-the-badge&logo=openai&logoColor=white)
@@ -157,30 +160,30 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 ![Pinecone](https://img.shields.io/badge/Pinecone-1E2A3D?style=for-the-badge)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-1E2A3D?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
-<img src="assets/stack-llmops-evaluation.svg?v=202612150543" height="30" alt="LLMOps · Evaluation"><br>
+<img src="assets/stack-llmops-evaluation.svg?v=202612150600" height="30" alt="LLMOps · Evaluation"><br>
 ![Langfuse](https://img.shields.io/badge/Langfuse-1E2A3D?style=for-the-badge)
 ![DeepEval](https://img.shields.io/badge/DeepEval-1E2A3D?style=for-the-badge)
 ![Ragas](https://img.shields.io/badge/Ragas-1E2A3D?style=for-the-badge)
 ![LangSmith](https://img.shields.io/badge/LangSmith-1E2A3D?style=for-the-badge&logo=langchain&logoColor=white)
 
-<img src="assets/stack-ml-dl.svg?v=202612150543" height="30" alt="ML · DL"><br>
+<img src="assets/stack-ml-dl.svg?v=202612150600" height="30" alt="ML · DL"><br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-1E2A3D?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
 ![SpikingJelly](https://img.shields.io/badge/SpikingJelly-1E2A3D?style=for-the-badge)
 ![CUDA](https://img.shields.io/badge/CUDA-1E2A3D?style=for-the-badge&logo=nvidia&logoColor=76B900)
 
-<img src="assets/stack-backend.svg?v=202612150543" height="30" alt="Backend"><br>
+<img src="assets/stack-backend.svg?v=202612150600" height="30" alt="Backend"><br>
 ![Python](https://img.shields.io/badge/Python-1E2A3D?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1E2A3D?style=for-the-badge&logo=fastapi&logoColor=009688)
 ![Django](https://img.shields.io/badge/Django-1E2A3D?style=for-the-badge&logo=django&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1E2A3D?style=for-the-badge&logo=springboot&logoColor=6DB33F)
 ![Celery](https://img.shields.io/badge/Celery-1E2A3D?style=for-the-badge&logo=celery&logoColor=white)
 
-<img src="assets/stack-frontend.svg?v=202612150543" height="30" alt="Frontend"><br>
+<img src="assets/stack-frontend.svg?v=202612150600" height="30" alt="Frontend"><br>
 ![TypeScript](https://img.shields.io/badge/TypeScript-1E2A3D?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-1E2A3D?style=for-the-badge&logo=react&logoColor=61dafb)
 ![Vite](https://img.shields.io/badge/Vite-1E2A3D?style=for-the-badge&logo=vite&logoColor=646CFF)
 
-<img src="assets/stack-data-infra.svg?v=202612150543" height="30" alt="Data · Infra"><br>
+<img src="assets/stack-data-infra.svg?v=202612150600" height="30" alt="Data · Infra"><br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E2A3D?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-1E2A3D?style=for-the-badge&logo=neo4j&logoColor=4581C3)
 ![Redis](https://img.shields.io/badge/Redis-1E2A3D?style=for-the-badge&logo=redis&logoColor=FF4438)
@@ -194,4 +197,4 @@ Langfuse·DeepEval로 평가와 회귀 검증 체계를 만들어 프롬프트�
 
 <br>
 
-<img src="assets/footer.svg?v=202612150543" alt="Thanks for visiting" width="100%">
+<img src="assets/footer.svg?v=202612150600" alt="Thanks for visiting" width="100%">
