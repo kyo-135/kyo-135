@@ -38,16 +38,12 @@ LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔�
 
 <img src="assets/label-can-do.svg?v=202612150626" height="30" alt="What I Can Do">
 
-- **AI 에이전트 설계** — LangGraph 메인 에이전트가 업무 Agent를 병렬 호출하는 오케스트레이션, 입력 가드레일(Decision Guard), 체크포인트 기반 Human-in-the-loop 승인 흐름을 설계·구현할 수 있습니다.<br>`LangGraph` `LangChain` `OpenAI` `PostgreSQL`
+- **AI 에이전트 설계** — LangGraph/LangChain 기반 다중 Agent 오케스트레이션, 입력 가드레일, 체크포인트 기반 멀티턴 대화 및 Human-in-the-loop 승인 흐름을 설계·구현할 수 있습니다.<br>`LangGraph` `LangChain` `OpenAI` `PostgreSQL`
 - **MCP 도구 계층** — 에이전트가 사용자 권한 범위 안에서 읽고, 승인된 변경만 쓰도록 MCP 도구와 서비스 간 조회 범위 검증을 설계할 수 있습니다.<br>`MCP` `FastAPI`
 - **RAG 검색 설계** — 문서 구조를 보존하는 청킹과 namespace·메타데이터 필터를 설계하고, 지식 그래프·벡터·BM25 검색을 RRF로 결합한 하이브리드 검색과 시점·권한 필터로 노출 범위를 제어하는 검색 파이프라인을 구현하며, 평가 세트로 근거 재현율과 정보 누설을 검증할 수 있습니다.<br>`Elasticsearch` `Pinecone` `Neo4j` `E5` `LangChain`
 - **LLMOps·평가** — Langfuse로 질문·근거·답변을 추적하고, 평가 세트 기반 회귀 평가를 통과한 프롬프트만 후보로 올리는 버전 관리와 사용자 피드백 점수 연동을 구축할 수 있습니다.<br>`Langfuse` `RAGAS` `DeepEval`
 - **백엔드** — FastAPI AI 서비스와 Spring Boot(Kotlin) 업무 서비스를 SSE 스트리밍·내부 API로 연결하고, pytest·JUnit 테스트로 계약을 검증할 수 있습니다.<br>`FastAPI` `Spring Boot` `Kotlin` `PostgreSQL` `Docker Compose` `GitHub Actions` `pytest` `JUnit`
-- **프론트엔드** — React·TypeScript로 작업 진행 표시, 승인 카드, 원고 비교 화면 등 AI 대화 UI를 구현할 수 있습니다.<br>`React` `TypeScript` `Vite`
-- **코딩 에이전트 협업** — 설계 문서와 `AGENTS.md`로 코딩 에이전트의 작업 지침을 정의하고, 다섯 단계 워크플로우로 변경을 검증할 수 있습니다.<br>`Claude Code` `Orca` `AGENTS.md`
 - **데이터 전처리·ML/DL** — 대용량 원본 데이터를 chunk 단위로 정제·적재하고 시계열 활동 이력을 집계 피처로 설계하는 전처리 파이프라인을 구현할 수 있습니다. 시간 기반 교차 검증으로 데이터 누수를 막으며 선형·트리·부스팅·앙상블 모델을 비교·선정하고, PyTorch로 딥러닝 실험을 설계·재현할 수 있습니다.<br>`pandas` `NumPy` `DuckDB` `PyArrow` `scikit-learn` `XGBoost` `LightGBM` `PyTorch` `SpikingJelly`
-
-<sub>커밋 분석 기준 · STORYFORK 425건(머지 제외 354건: fix 152 · feat 92 · docs 50 · test 20 · refactor 18) · PLAYDATA LXP 2.0 15건 · Yelp 리텐션 예측 15건 · SNN Fine-Pruning 9건</sub>
 
 <a id="projects"></a>
 
