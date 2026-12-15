@@ -1,6 +1,15 @@
-<div align="center">
+<img src="assets/banner.svg" alt="Kim Ki-Ho · AI / AX / Backend Engineer" width="100%">
 
-<img src="assets/banner.svg" alt="Kim Ki-Ho · AI Engineer · LLM Agent / RAG / LLMOps" width="100%">
+<img src="assets/label-contact.svg" width="100%" alt="Contact">
+
+<a href="mailto:"><img src="assets/contact-email.svg" width="49%" alt="Email"></a>
+
+<img src="assets/label-community.svg" width="100%" alt="Community">
+
+<a href="https://github.com/kyo-135"><img src="assets/community-github.svg" width="49%" alt="GitHub: github.com/kyo-135"></a>
+<a href="https://velog.io/@"><img src="assets/community-velog.svg" width="49%" alt="velog"></a>
+
+<div align="center">
 
 <a href="https://github.com/kyo-135"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3A7DC4&center=true&vCenter=true&width=640&lines=Multi-Agent+Orchestration+with+LangGraph;RAG+%26+Vector+Search+Pipelines;LLMOps%3A+Tracing%2C+Evaluation%2C+Regression;Backdoor+Defense+for+Spiking+Neural+Networks" alt="Typing SVG"></a>
 

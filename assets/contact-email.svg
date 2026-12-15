@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="70" viewBox="0 0 400 70" role="img" aria-label="EMAIL [이메일 주소 입력]">
+  <defs><clipPath id="c"><rect width="400" height="70" rx="10"/></clipPath></defs>
+  <g clip-path="url(#c)">
+  <rect width="400" height="70" fill="#FFFFFF"/><rect width="400" height="26" fill="#1E2A3D"/>
+  <circle cx="16" cy="13" r="4" fill="#D94848"/>
+  <text x="28" y="17.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#C9D3E3">EMAIL</text>
+  <g transform="translate(14,36)" fill="none" stroke="#1E2A3D" stroke-width="2" stroke-linejoin="round"><rect x="1" y="3" width="20" height="16" rx="2.5"/><path d="M2 5 L11.0 12.0 L20 5"/></g>
+  <text x="46" y="53" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1B2433">[이메일 주소 입력]</text>
+  </g>
+  <rect x=".75" y=".75" width="398.5" height="68.5" rx="10" fill="none" stroke="#DCE1EA" stroke-width="1.5"/>
+</svg>
