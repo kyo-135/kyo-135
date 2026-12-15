@@ -1,15 +1,15 @@
-<img src="assets/banner.svg?v=202612150940" alt="Kim Ki-Ho · AI / AX / Backend Engineer" width="100%">
+<img src="assets/banner.svg?v=202612151010" alt="Kim Ki-Ho · AI / AX / Backend Engineer" width="100%">
 
-<img src="assets/typing.svg?v=202612150940" width="100%" alt="AI · AX · Backend Engineer — AI Agent Architecture · RAG Retrieval Strategy · LLM Evaluation">
+<img src="assets/typing.svg?v=202612151010" width="100%" alt="AI · AX · Backend Engineer — AI Agent Architecture · RAG Retrieval Strategy · LLM Evaluation">
 
-<img src="assets/label-contact.svg?v=202612150940" width="100%" alt="Contact">
+<img src="assets/label-contact.svg?v=202612151010" width="100%" alt="Contact">
 
-<a href="mailto:rlarlgh1358@gmail.com"><img src="assets/contact-email.svg?v=202612150940" width="49%" alt="Email: rlarlgh1358@gmail.com"></a>
+<a href="mailto:rlarlgh1358@gmail.com"><img src="assets/contact-email.svg?v=202612151010" width="49%" alt="Email: rlarlgh1358@gmail.com"></a>
 
-<img src="assets/label-community.svg?v=202612150940" width="100%" alt="Community">
+<img src="assets/label-community.svg?v=202612151010" width="100%" alt="Community">
 
-<a href="https://github.com/kyo-135"><img src="assets/community-github.svg?v=202612150940" width="49%" alt="GitHub: github.com/kyo-135"></a>
-<a href="https://velog.io/@kimkyo/posts"><img src="assets/community-velog.svg?v=202612150940" width="49%" alt="velog: velog.io/@kimkyo"></a>
+<a href="https://github.com/kyo-135"><img src="assets/community-github.svg?v=202612151010" width="49%" alt="GitHub: github.com/kyo-135"></a>
+<a href="https://velog.io/@kimkyo/posts"><img src="assets/community-velog.svg?v=202612151010" width="49%" alt="velog: velog.io/@kimkyo"></a>
 
 <div align="center">
 
@@ -24,9 +24,9 @@
 
 <a id="about"></a>
 
-<img src="assets/section-about.svg?v=202612150940" width="100%" alt="About Me">
+<img src="assets/section-about.svg?v=202612151010" width="100%" alt="About Me">
 
-<img src="assets/about-intro.svg?v=202612150940" width="100%" alt="Human-in-the-Loop Engineer: 에이전트에게 일을 맡기는 방식을 설계하는 엔지니어입니다.">
+<img src="assets/about-intro.svg?v=202612151010" width="100%" alt="Human-in-the-Loop Engineer: 에이전트에게 일을 맡기는 방식을 설계하는 엔지니어입니다.">
 
 LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔지니어입니다. SK네트웍스 Family AI 캠프 34기에서 다중 에이전트 아키텍처, RAG 검색 전략, LLM 평가·개선을 맡았고, 스파이킹 신경망 백도어 방어 연구로 *Electronics*(MDPI, 2026)에 1저자 논문을 게재했습니다.
 
@@ -34,9 +34,9 @@ LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔�
 - **관찰** — 아키텍처 세부 설계와 테스트·검증은 아직 사람의 몫이고, 지침·Hook·MCP·오케스트레이션·Skill·Plugin 구성에 따라 결과가 천차만별입니다.
 - **방식** — Orca로 에이전트를 오케스트레이션하고 도구를 단계마다 배치해, 아래 다섯 단계를 지킵니다.
 
-<img src="assets/about-workflow.svg?v=202612150940" width="100%" alt="문제 정의 → 수정·구현 설계 → 구현 → 테스트 → 검증">
+<img src="assets/about-workflow.svg?v=202612151010" width="100%" alt="문제 정의 → 수정·구현 설계 → 구현 → 테스트 → 검증">
 
-<img src="assets/label-can-do.svg?v=202612150940" height="30" alt="What I Can Do">
+<img src="assets/label-can-do.svg?v=202612151010" height="30" alt="What I Can Do">
 
 - **AI 에이전트 설계** — LangGraph/LangChain 기반 다중 Agent 오케스트레이션, 입력 가드레일, 체크포인트 기반 멀티턴 대화 및 Human-in-the-loop 승인 흐름을 설계·구현할 수 있습니다.
 - **MCP 도구 계층** — 에이전트가 사용자 권한 범위 안에서 읽고, 승인된 변경만 쓰도록 MCP 도구와 서비스 간 조회 범위 검증을 설계할 수 있습니다.
@@ -47,20 +47,20 @@ LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔�
 
 <a id="projects"></a>
 
-<img src="assets/section-projects.svg?v=202612150940" width="100%" alt="Projects">
+<img src="assets/section-projects.svg?v=202612151010" width="100%" alt="Projects">
 
-<img src="assets/entry-001.svg?v=202612150940" width="100%" alt="No.001 PLAYDATA LXP 2.0">
+<img src="assets/entry-001.svg?v=202612151010" width="100%" alt="No.001 PLAYDATA LXP 2.0">
 
 ### 부트캠프 LMS를 확장한 AI 학습·취업 코치
 
 > SK네트웍스 Family AI 캠프 34기 4차 프로젝트 · 2026.09 ~ 2026.10<br>
 > Repository : [SKNETWORKS-FAMILY-AICAMP/SKN34-4th-2Team](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-4th-2Team)
 
-부트캠프 LMS를 학습 경험 플랫폼(LXP)으로 확장해, 학생이 훈련 정책·공지·전 기수 프로젝트를 챗봇에 묻고 채용 추천과 이력서 첨삭을 받는 서비스입니다.<br>&nbsp;
+<img src="assets/intro-001.svg?v=202612151010" width="100%" alt="부트캠프 LMS를 학습 경험 플랫폼(LXP)으로 확장해, 학생이 훈련 정책·공지·전 기수 프로젝트를 챗봇에 묻고 채용 추천과 이력서 첨삭을 받는 서비스입니다.">
 
 > <sub>▶ 시연 영상 : 학생 대시보드의 학습 도우미 챗봇에 34기 장려금 정책(출석률 기준·월 최대 합계·일일 산정액)을 질문하고, 정책 문서를 근거로 한 답변을 받는 장면</sub>
 
-<img src="assets/demo-lxp.gif?v=202612150940" width="100%" alt="PLAYDATA LXP 학생 챗봇 시연: 34기 장려금 정책 질문 → 답변">
+<img src="assets/demo-lxp.gif?v=202612151010" width="100%" alt="PLAYDATA LXP 학생 챗봇 시연: 34기 장려금 정책 질문 → 답변">
 
 **담당 역할** : 학생 LXP 챗봇 개선·트러블슈팅 · 정책 문서 청킹·벡터 적재 파이프라인 재설계 · 벡터 DB 스키마 설계 · 주요 기능 테스트 · README·필수 산출물 작성
 
@@ -93,18 +93,18 @@ LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔�
 
 </details>
 
-<img src="assets/entry-002.svg?v=202612150940" width="100%" alt="No.002 STORYFORK">
+<img src="assets/entry-002.svg?v=202612151010" width="100%" alt="No.002 STORYFORK">
 
 ### 다중 AI 에이전트 기반 독자 참여형 스토리 창작 플랫폼
 
 > SK네트웍스 Family AI 캠프 34기 최종 프로젝트 · 2026.10 ~ 2026.12<br>
 > Repository : [SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-4TEAM](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-4TEAM)
 
-작가와 AI가 함께 회차를 집필하고, 독자는 원작의 특정 회차에서 이야기를 분기(Fork)해 이어 쓰는 창작 플랫폼입니다.<br>&nbsp;
+<img src="assets/intro-002.svg?v=202612151010" width="100%" alt="작가와 AI가 함께 회차를 집필하고, 독자는 원작의 특정 회차에서 이야기를 분기(Fork)해 이어 쓰는 창작 플랫폼입니다.">
 
 > <sub>▶ 시연 영상 : 집필실에서 새 회차를 만들고 AI 채팅에 장면 집필을 요청 → 작업 진행 단계(요청 확인·회차 읽기·원고·설정 검색) 표시 → 승인 카드에서 반영 전후 비교 → 초안에 반영하는 장면</sub>
 
-<img src="assets/demo-storyfork.gif?v=202612150940" width="100%" alt="STORYFORK 집필 AI 시연: 요청 → 작업 진행 단계 → 승인 카드 → 원고 반영">
+<img src="assets/demo-storyfork.gif?v=202612151010" width="100%" alt="STORYFORK 집필 AI 시연: 요청 → 작업 진행 단계 → 승인 카드 → 원고 반영">
 
 **담당 역할** : AI 에이전트 전체 아키텍처 설계·구현 · RAG 검색 전략·아키텍처 설계·구현 · LLM 평가 및 개선
 
@@ -148,14 +148,14 @@ LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔�
 
 </details>
 
-<img src="assets/entry-003.svg?v=202612150940" width="100%" alt="No.003 SNN Fine-Pruning">
+<img src="assets/entry-003.svg?v=202612151010" width="100%" alt="No.003 SNN Fine-Pruning">
 
 ### 스파이킹 신경망 백도어 제거 연구 (HS-FP · SS-FP)
 
 > 연구 프로젝트 · 2025.12 ~ 2026.02 · *Electronics* 2026 게재 (1저자)<br>
 > Repository : [gggggggho/SNN-Fine-pruning](https://github.com/gggggggho/SNN-Fine-pruning) · Paper : [doi:10.3390/electronics15050937](https://doi.org/10.3390/electronics15050937)
 
-뉴로모픽 이벤트 데이터로 학습한 SNN의 백도어를 제거하는 두 가지 fine-pruning 기법을 제안하고, 연구 설계부터 구현·실험·논문 작성까지 수행했습니다.
+<img src="assets/intro-003.svg?v=202612151010" width="100%" alt="뉴로모픽 이벤트 데이터로 학습한 SNN의 백도어를 제거하는 두 가지 fine-pruning 기법을 제안하고, 연구 설계부터 구현·실험·논문 작성까지 수행했습니다.">
 
 - hook으로 은닉층 평균 활성값을 측정해 저활성 FC 뉴런부터 순차 제거한 뒤 surrogate gradient로 미세 조정하는 HS-FP 구현.
 - 누적 spike 수로 제거 순서를 정하고 convolution 층은 STDP, 나머지는 surrogate gradient로 미세 조정하는 SS-FP 구현.
@@ -170,11 +170,11 @@ LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔�
 
 <a id="tech-stack"></a>
 
-<img src="assets/section-stack.svg?v=202612150940" width="100%" alt="Tech Stack">
+<img src="assets/section-stack.svg?v=202612151010" width="100%" alt="Tech Stack">
 
 <div align="center">
 
-<img src="assets/stack-ai-llm.svg?v=202612150940" height="30" alt="AI · LLM"><br>
+<img src="assets/stack-ai-llm.svg?v=202612151010" height="30" alt="AI · LLM"><br>
 ![LangChain](https://img.shields.io/badge/LangChain-1E2A3D?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1E2A3D?style=for-the-badge&logo=langgraph&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-1E2A3D?style=for-the-badge&logo=openai&logoColor=white)
@@ -182,30 +182,30 @@ LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔�
 ![Pinecone](https://img.shields.io/badge/Pinecone-1E2A3D?style=for-the-badge)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-1E2A3D?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
-<img src="assets/stack-llmops-evaluation.svg?v=202612150940" height="30" alt="LLMOps · Evaluation"><br>
+<img src="assets/stack-llmops-evaluation.svg?v=202612151010" height="30" alt="LLMOps · Evaluation"><br>
 ![Langfuse](https://img.shields.io/badge/Langfuse-1E2A3D?style=for-the-badge)
 ![DeepEval](https://img.shields.io/badge/DeepEval-1E2A3D?style=for-the-badge)
 ![Ragas](https://img.shields.io/badge/Ragas-1E2A3D?style=for-the-badge)
 ![LangSmith](https://img.shields.io/badge/LangSmith-1E2A3D?style=for-the-badge&logo=langchain&logoColor=white)
 
-<img src="assets/stack-ml-dl.svg?v=202612150940" height="30" alt="ML · DL"><br>
+<img src="assets/stack-ml-dl.svg?v=202612151010" height="30" alt="ML · DL"><br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-1E2A3D?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
 ![SpikingJelly](https://img.shields.io/badge/SpikingJelly-1E2A3D?style=for-the-badge)
 ![CUDA](https://img.shields.io/badge/CUDA-1E2A3D?style=for-the-badge&logo=nvidia&logoColor=76B900)
 
-<img src="assets/stack-backend.svg?v=202612150940" height="30" alt="Backend"><br>
+<img src="assets/stack-backend.svg?v=202612151010" height="30" alt="Backend"><br>
 ![Python](https://img.shields.io/badge/Python-1E2A3D?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1E2A3D?style=for-the-badge&logo=fastapi&logoColor=009688)
 ![Django](https://img.shields.io/badge/Django-1E2A3D?style=for-the-badge&logo=django&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1E2A3D?style=for-the-badge&logo=springboot&logoColor=6DB33F)
 ![Celery](https://img.shields.io/badge/Celery-1E2A3D?style=for-the-badge&logo=celery&logoColor=white)
 
-<img src="assets/stack-frontend.svg?v=202612150940" height="30" alt="Frontend"><br>
+<img src="assets/stack-frontend.svg?v=202612151010" height="30" alt="Frontend"><br>
 ![TypeScript](https://img.shields.io/badge/TypeScript-1E2A3D?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-1E2A3D?style=for-the-badge&logo=react&logoColor=61dafb)
 ![Vite](https://img.shields.io/badge/Vite-1E2A3D?style=for-the-badge&logo=vite&logoColor=646CFF)
 
-<img src="assets/stack-data-infra.svg?v=202612150940" height="30" alt="Data · Infra"><br>
+<img src="assets/stack-data-infra.svg?v=202612151010" height="30" alt="Data · Infra"><br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E2A3D?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-1E2A3D?style=for-the-badge&logo=neo4j&logoColor=4581C3)
 ![Redis](https://img.shields.io/badge/Redis-1E2A3D?style=for-the-badge&logo=redis&logoColor=FF4438)
@@ -219,4 +219,4 @@ LLM 에이전트와 RAG 기반 AI 서비스를 설계하고 구현하는 AI 엔�
 
 <br>
 
-<img src="assets/footer.svg?v=202612150940" alt="Thanks for visiting" width="100%">
+<img src="assets/footer.svg?v=202612151010" alt="Thanks for visiting" width="100%">
