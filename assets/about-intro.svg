@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Human-in-the-Loop Engineer: 에이전트에게 일을 맡기는 방식을 설계하는 엔지니어입니다.">
-  <defs><clipPath id="r"><rect width="1200" height="250" rx="16"/></clipPath></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="178" viewBox="0 0 1200 178" role="img" aria-label="Human-in-the-Loop Engineer: 에이전트에게 일을 맡기는 방식을 설계하는 엔지니어입니다.">
+  <defs><clipPath id="r"><rect width="1200" height="178" rx="16"/></clipPath></defs>
   <g clip-path="url(#r)">
-  <rect width="1200" height="250" fill="#FFFFFF"/>
-  <rect width="10" height="250" fill="#D94848"/>
-  <text x="56" y="92" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#1B2433">에이전트에게 일을 맡기는 방식을</text>
-  <text x="56" y="152" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#3A7DC4">설계하는 엔지니어입니다.</text>
-  <text x="58" y="202" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#5A6577">Human-in-the-Loop Engineer</text>
-  <text x="1152" y="218" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#9FB0C9">ABOUT · No.0135</text>
+  <rect width="1200" height="178" fill="#FFFFFF"/>
+  <rect width="8" height="178" fill="#D94848"/>
+  <text x="50" y="66" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#1B2433">에이전트에게 일을 맡기는 방식을</text>
+  <text x="50" y="112" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#3A7DC4">설계하는 엔지니어입니다.</text>
+  <text x="52" y="148" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#5A6577">Human-in-the-Loop Engineer</text>
+  <text x="1160" y="152" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#9FB0C9">ABOUT · No.0135</text>
   </g>
-  <rect x=".75" y=".75" width="1198.5" height="248.5" rx="16" fill="none" stroke="#DCE1EA" stroke-width="1.5"/>
+  <rect x=".75" y=".75" width="1198.5" height="176.5" rx="16" fill="none" stroke="#DCE1EA" stroke-width="1.5"/>
 </svg>
